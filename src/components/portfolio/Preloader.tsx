@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
-const MIN_DURATION = 5000;
+const MIN_DURATION = 3000;
 
 export function Preloader() {
   const [progress, setProgress] = useState(0);
