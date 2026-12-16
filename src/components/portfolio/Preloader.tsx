@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
-const MIN_DURATION = 1400;
+const MIN_DURATION = 5000;
 
 export function Preloader() {
   const [progress, setProgress] = useState(0);
@@ -27,12 +27,20 @@ export function Preloader() {
     window.addEventListener("load", onLoad);
 
     const tick = () => {
+      const elapsed = Date.now() - startRef.current;
+      const t = Math.min(1, elapsed / MIN_DURATION);
+      const eased = 1 - Math.pow(1 - t, 3);
       const ratio = loaded / total;
-      const target = finished ? 100 : Math.min(92, 18 + ratio * 74);
-      setProgress((current) => {
-        const next = current + (target - current) * 0.09;
-        return next > 99.4 ? 100 : next;
-      });
+      const real = finished ? 100 : Math.min(92, 18 + ratio * 74);
+      if (finished && elapsed >= MIN_DURATION) {
+        setProgress(100);
+      } else {
+        const target = Math.min(real, eased * 100);
+        setProgress((current) => {
+          const next = current + (target - current) * 0.12;
+          return next > 99.4 ? 100 : next;
+        });
+      }
       rafRef.current = requestAnimationFrame(tick);
     };
     rafRef.current = requestAnimationFrame(tick);
