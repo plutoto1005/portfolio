@@ -12,7 +12,7 @@ const kanit = Kanit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sudarshan.dev"),
+  metadataBase: new URL("https://sudarshan.portfolio"),
   title: "SUDARSHAN -- Creative Website Developer",
   description:
     "SUDARSHAN is a creative website developer building modern business websites, premium UI/UX, interactive 3D experiences and high-performance web experiences.",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     title: "SUDARSHAN -- Creative Website Developer",
     description:
       "I build digital experiences that stand out. Modern business websites, premium UI/UX, interactive 3D and high-performance development.",
-    url: "https://sudarshan.dev",
+    url: "https://sudarshan.portfolio",
     siteName: "SUDARSHAN",
     type: "website",
   },
