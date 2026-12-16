@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner"
 import { TooltipProvider } from "@/components/ui/tooltip"
+import { Preloader } from "@/components/portfolio/Preloader"
 
 const kanit = Kanit({
   variable: "--font-kanit",
@@ -50,6 +51,7 @@ export default function RootLayout({
       <body className="antialiased">
         <TooltipProvider>
           <Toaster />
+          <Preloader />
           {children}
         </TooltipProvider>
         {/* WARNING FOR AGENT: DO NOT REMOVE THIS SCRIPT */}
