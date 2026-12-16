@@ -12,9 +12,24 @@ const kanit = Kanit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://sudarshan.dev"),
   title: "SUDARSHAN -- Creative Website Developer",
   description:
     "SUDARSHAN is a creative website developer building modern business websites, premium UI/UX, interactive 3D experiences and high-performance web experiences.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "SUDARSHAN -- Creative Website Developer",
+    description:
+      "I build digital experiences that stand out. Modern business websites, premium UI/UX, interactive 3D and high-performance development.",
+    url: "https://sudarshan.dev",
+    siteName: "SUDARSHAN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "SUDARSHAN -- Creative Website Developer",
+    description: "I build digital experiences that stand out.",
+  },
 };
 
 export default function RootLayout({
