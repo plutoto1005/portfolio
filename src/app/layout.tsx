@@ -24,13 +24,21 @@ export const metadata: Metadata = {
     url: "https://sudarshan.portfolio",
     siteName: "SUDARSHAN",
     type: "website",
+    images: [{ url: "/avatar.jpg", width: 1200, height: 1200, alt: "Sudarshan" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "SUDARSHAN -- Creative Website Developer",
     description: "I build digital experiences that stand out.",
+    images: ["/avatar.jpg"],
   },
-};
+  icons: {
+    icon: [
+      { url: "/icon.jpg", type: "image/jpeg", sizes: "512x512" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    apple: [{ url: "/icon.jpg", sizes: "180x180" }],
+  },};
 
 export default function RootLayout({
   children,
