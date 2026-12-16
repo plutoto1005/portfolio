@@ -35,10 +35,9 @@ export function HeroSection() {
 
       <div className="relative overflow-hidden">
         <FadeIn y={40} delay={0.15}>
-          <h1 className="hero-heading w-full whitespace-nowrap text-[10.5vw] font-black uppercase leading-none tracking-tight sm:text-[11.5vw] md:text-[12vw] lg:text-[12.5vw]">
-            <span className="block">I build digital</span>
-            <span className="block">experiences</span>
-            <span className="block">that stand out.</span>
+          <h1 className="hero-heading w-full whitespace-nowrap text-[13vw] font-black uppercase leading-none tracking-tight sm:text-[14vw] md:text-[15vw] lg:text-[15.5vw]">
+            <span className="block">Hi, i&apos;m</span>
+            <span className="block">Sudarshan</span>
           </h1>
         </FadeIn>
       </div>
