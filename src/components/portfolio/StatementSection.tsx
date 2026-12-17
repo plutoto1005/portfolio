@@ -12,7 +12,7 @@ export function StatementSection() {
             style={{ fontSize: "clamp(2.2rem, 7.2vw, 130px)" }}
           >
             I build digital experiences
-            <br />
+            <br />{" "}
             that stand out.
           </h2>
         </FadeIn>

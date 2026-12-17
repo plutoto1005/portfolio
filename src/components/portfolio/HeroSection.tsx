@@ -1,17 +1,16 @@
 "use client";
 
+import Image from "next/image";
+import Link from "next/link";
 import { FadeIn } from "./FadeIn";
 import { Magnet } from "./Magnet";
 import { ContactButton } from "./ContactButton";
 
 const NAV_LINKS = [
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Services", href: "/#services" },
+  { label: "Contact", href: "/#contact" },
 ];
-
-const PORTRAIT_URL =
-  "https://shrug-person-78902957.figma.site/_components/v2/d24c01ad3a56fc65e942a1f501eb73db42d7cf9a/Rectangle_40443.81459862.png";
 
 export function HeroSection() {
   return (
@@ -22,22 +21,32 @@ export function HeroSection() {
       <FadeIn y={-20} delay={0} duration={0.7} as="nav">
         <div className="flex items-center justify-between px-6 pt-6 md:px-10 md:pt-8">
           {NAV_LINKS.map((link) => (
-            <a
+            <Link
               key={link.label}
               href={link.href}
               className="text-sm font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity duration-200 hover:opacity-70 md:text-lg lg:text-[1.4rem]"
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </div>
       </FadeIn>
 
-      <div className="relative overflow-hidden">
+<div className="relative overflow-hidden">
         <FadeIn y={40} delay={0.15}>
-          <h1 className="hero-heading w-full whitespace-nowrap text-[13vw] font-black uppercase leading-none tracking-tight sm:text-[14vw] md:text-[15vw] lg:text-[15.5vw]">
-            <span className="block">Hi, i&apos;m</span>
-            <span className="block">Sudarshan</span>
+          <h1 className="w-full font-black uppercase leading-none tracking-tight">
+            <span className="hero-heading block whitespace-nowrap text-[13vw] sm:text-[14vw] md:text-[15vw] lg:text-[15.5vw]">
+              Hi, i&apos;m
+            </span>{" "}
+            <span className="hero-heading block whitespace-nowrap text-[13vw] sm:text-[14vw] md:text-[15vw] lg:text-[15.5vw]">
+              Sudarshan
+            </span>{" "}
+            <span
+              className="mt-3 block whitespace-nowrap font-bold normal-case tracking-tight text-[#D7E2EA]/70 sm:mt-4"
+              style={{ fontSize: "clamp(1rem, 3.2vw, 2.9rem)" }}
+            >
+              Creative Website Developer
+            </span>
           </h1>
         </FadeIn>
       </div>
@@ -51,10 +60,15 @@ export function HeroSection() {
             inactiveTransition="transform 0.6s ease-in-out"
             className="pointer-events-auto"
           >
-            <img
-              src={PORTRAIT_URL}
-              alt="SUDARSHAN, creative website developer"
-              className="w-full select-none drop-shadow-[0_25px_60px_rgba(0,0,0,0.55)]"
+            <Image
+              src="/images/portrait.webp"
+              alt="Sudarshan, a creative website developer building business, restaurant and 3D websites"
+              width={1000}
+              height={1083}
+              priority
+              fetchPriority="high"
+              sizes="(max-width: 640px) 280px, (max-width: 1024px) 440px, 520px"
+              className="h-auto w-full select-none drop-shadow-[0_25px_60px_rgba(0,0,0,0.55)]"
               draggable={false}
             />
           </Magnet>
@@ -67,8 +81,8 @@ export function HeroSection() {
             className="max-w-[160px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[220px] md:max-w-[260px]"
             style={{ fontSize: "clamp(0.75rem, 1.4vw, 1.5rem)" }}
           >
-            Creative website developer crafting striking and unforgettable
-            digital projects
+            Business websites, restaurant websites and interactive 3D
+            experiences built to be fast, memorable and search-ready
           </p>
         </FadeIn>
         <FadeIn y={20} delay={0.5}>

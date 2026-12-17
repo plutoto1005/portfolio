@@ -1,34 +1,47 @@
 "use client";
 
+import Image from "next/image";
 import { FadeIn } from "./FadeIn";
 import { AnimatedText } from "./AnimatedText";
 import { ContactButton } from "./ContactButton";
 
 const DECOR = {
   topLeft: {
-    src: "https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png",
+    src: "/images/decor-moon.webp",
+    alt: "Decorative 3D moon illustration",
+    width: 400,
+    height: 400,
     className:
       "top-[4%] left-[1%] w-[120px] sm:left-[2%] sm:w-[160px] md:left-[4%] md:w-[210px]",
   },
   bottomLeft: {
-    src: "https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png",
+    src: "/images/decor-figure.webp",
+    alt: "Decorative 3D character illustration",
+    width: 320,
+    height: 340,
     className:
       "bottom-[8%] left-[3%] w-[100px] sm:left-[6%] sm:w-[140px] md:left-[10%] md:w-[180px]",
   },
   topRight: {
-    src: "https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png",
+    src: "/images/decor-lego.webp",
+    alt: "Decorative 3D building blocks illustration",
+    width: 400,
+    height: 487,
     className:
       "top-[4%] right-[1%] w-[120px] sm:right-[2%] sm:w-[160px] md:right-[4%] md:w-[210px]",
   },
   bottomRight: {
-    src: "https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png",
+    src: "/images/decor-group.webp",
+    alt: "Decorative 3D character group illustration",
+    width: 420,
+    height: 413,
     className:
       "bottom-[8%] right-[3%] w-[130px] sm:right-[6%] sm:w-[170px] md:right-[10%] md:w-[220px]",
   },
 };
 
 const ABOUT_TEXT =
-  "I'm a website developer passionate about transforming ideas into powerful digital experiences. I combine modern design, thoughtful interactions and clean development to create websites that look exceptional and work flawlessly.";
+  "I'm Sudarshan, a creative website developer based in Kalaburagi, Karnataka. I build business websites, restaurant websites and interactive 3D experiences, combining thoughtful UI/UX, clean development and search-friendly structure so every site looks exceptional, loads fast and works flawlessly on every device.";
 
 export function AboutSection() {
   return (
@@ -43,7 +56,15 @@ export function AboutSection() {
         duration={0.9}
         className={`pointer-events-none absolute z-0 ${DECOR.topLeft.className}`}
       >
-        <img src={DECOR.topLeft.src} alt="" className="w-full" />
+        <Image
+          src={DECOR.topLeft.src}
+          alt={DECOR.topLeft.alt}
+          width={DECOR.topLeft.width}
+          height={DECOR.topLeft.height}
+          loading="lazy"
+          sizes="210px"
+          className="h-auto w-full"
+        />
       </FadeIn>
 
       <FadeIn
@@ -53,7 +74,15 @@ export function AboutSection() {
         duration={0.9}
         className={`pointer-events-none absolute z-0 ${DECOR.bottomLeft.className}`}
       >
-        <img src={DECOR.bottomLeft.src} alt="" className="w-full" />
+        <Image
+          src={DECOR.bottomLeft.src}
+          alt={DECOR.bottomLeft.alt}
+          width={DECOR.bottomLeft.width}
+          height={DECOR.bottomLeft.height}
+          loading="lazy"
+          sizes="180px"
+          className="h-auto w-full"
+        />
       </FadeIn>
 
       <FadeIn
@@ -63,7 +92,15 @@ export function AboutSection() {
         duration={0.9}
         className={`pointer-events-none absolute z-0 ${DECOR.topRight.className}`}
       >
-        <img src={DECOR.topRight.src} alt="" className="w-full" />
+        <Image
+          src={DECOR.topRight.src}
+          alt={DECOR.topRight.alt}
+          width={DECOR.topRight.width}
+          height={DECOR.topRight.height}
+          loading="lazy"
+          sizes="210px"
+          className="h-auto w-full"
+        />
       </FadeIn>
 
       <FadeIn
@@ -73,7 +110,15 @@ export function AboutSection() {
         duration={0.9}
         className={`pointer-events-none absolute z-0 ${DECOR.bottomRight.className}`}
       >
-        <img src={DECOR.bottomRight.src} alt="" className="w-full" />
+        <Image
+          src={DECOR.bottomRight.src}
+          alt={DECOR.bottomRight.alt}
+          width={DECOR.bottomRight.width}
+          height={DECOR.bottomRight.height}
+          loading="lazy"
+          sizes="220px"
+          className="h-auto w-full"
+        />
       </FadeIn>
 
       <div className="relative z-10 flex w-full max-w-4xl flex-col items-center gap-10 text-center sm:gap-14 md:gap-16">

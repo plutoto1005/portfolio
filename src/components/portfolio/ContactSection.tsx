@@ -111,7 +111,7 @@ export function ContactSection() {
             style={{ fontSize: "clamp(2.4rem, 8vw, 120px)" }}
           >
             Have an idea?
-            <br />
+            <br />{" "}
             Let&apos;s build something great.
           </h2>
         </FadeIn>

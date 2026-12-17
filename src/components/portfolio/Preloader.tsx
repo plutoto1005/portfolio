@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
 
@@ -100,9 +101,13 @@ export function Preloader() {
             transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
           >
             <div className="relative h-20 w-20 overflow-hidden rounded-full border border-[#D7E2EA]/25 sm:h-24 sm:w-24">
-              <img
-                src="/avatar.jpg"
-                alt="Sudarshan"
+              <Image
+                src="/images/avatar.webp"
+                alt="Sudarshan, creative website developer"
+                width={96}
+                height={96}
+                priority
+                sizes="96px"
                 className="h-full w-full object-cover"
               />
               <span className="absolute inset-0 rounded-full ring-1 ring-inset ring-white/10" />

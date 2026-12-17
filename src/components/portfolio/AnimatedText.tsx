@@ -18,18 +18,25 @@ function Character({
   progress: MotionValue<number>;
   range: [number, number];
 }) {
-  const opacity = useTransform(progress, range, [0.2, 1]);
+  const opacity = useTransform(progress, range, [0.15, 1]);
 
   return (
-    <span className="relative inline-block">
-      <span className="invisible">{char === " " ? "\u00A0" : char}</span>
-      <motion.span aria-hidden className="absolute inset-0" style={{ opacity }}>
-        {char === " " ? "\u00A0" : char}
-      </motion.span>
-    </span>
+    <motion.span aria-hidden className="inline-block" style={{ opacity }}>
+      {char}
+    </motion.span>
   );
 }
 
+/**
+ * Scroll-linked character reveal.
+ *
+ * The sentence exists in the DOM exactly once. Each character is its own
+ * element whose opacity is driven by scroll progress, and spaces are emitted
+ * as plain text between them so the paragraph still wraps and is read
+ * normally by assistive technology. Previously every character was rendered
+ * twice (a hidden spacer plus an absolute overlay) on top of a duplicated
+ * `aria-label`, which tripled the word count in the markup.
+ */
 export function AnimatedText({ text, className, style }: AnimatedTextProps) {
   const ref = useRef<HTMLParagraphElement>(null);
   const { scrollYProgress } = useScroll({
@@ -40,10 +47,15 @@ export function AnimatedText({ text, className, style }: AnimatedTextProps) {
   const characters = Array.from(text);
 
   return (
-    <p ref={ref} className={className} style={style} aria-label={text}>
+    <p ref={ref} className={className} style={style}>
       {characters.map((char, index) => {
         const start = index / characters.length;
         const end = start + 1 / characters.length;
+
+        if (char === " ") {
+          return <span key={`space-${index}`}> </span>;
+        }
+
         return (
           <Character
             key={`${char}-${index}`}

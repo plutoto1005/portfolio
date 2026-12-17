@@ -16,14 +16,15 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://sudarshan-mywebsite-0d96.vercel.app"),
 
   title: {
-    default: "Sudarshan | Creative Website Developer",
+    default:
+      "Creative Website Developer | Business, Restaurant & 3D Websites",
     template: "%s | Sudarshan",
   },
 
   description:
-    "I'm Sudarshan, a creative website developer building modern, premium, interactive and visually stunning digital experiences.",
+    "Creative website developer in Kalaburagi building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
 
-  alternates: { canonical: "/" },
+  alternates: { canonical: "https://sudarshan-mywebsite-0d96.vercel.app" },
 
   verification: {
     google: "GCehr-AOLObgOar4axivq49cfaFa0wZ6Nevdg7DuYoc",
@@ -34,10 +35,11 @@ export const metadata: Metadata = {
 
   openGraph: {
     type: "website",
+    locale: "en_IN",
     url: "https://sudarshan-mywebsite-0d96.vercel.app/",
-    title: "Sudarshan | Creative Website Developer",
+    title: "Creative Website Developer | Business, Restaurant & 3D Websites",
     description:
-      "I build digital experiences that stand out. Explore my portfolio of modern websites, creative development and interactive digital experiences.",
+      "I build digital experiences that stand out. Business websites, restaurant websites, premium UI/UX and interactive 3D development by Sudarshan, a creative website developer in Kalaburagi.",
     siteName: "Sudarshan Portfolio",
     images: [
       {
@@ -51,14 +53,22 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Sudarshan | Creative Website Developer",
-    description: "I build digital experiences that stand out.",
+    title: "Creative Website Developer | Business, Restaurant & 3D Websites",
+    description:
+      "Business websites, restaurant websites and interactive 3D experiences built to be fast, memorable and search-ready.",
     images: ["/og-image.png"],
   },
 
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
 
   icons: {

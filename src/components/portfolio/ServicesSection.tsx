@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
 
 const SERVICES = [
@@ -8,30 +10,35 @@ const SERVICES = [
     name: "Business Websites",
     description:
       "Modern, high-converting company websites built with clean structure, fast performance and a premium visual identity that makes your brand credible.",
+    href: "/business-website-development",
   },
   {
     number: "02",
     name: "UI/UX Design",
     description:
       "Thoughtful interfaces designed around real user journeys -- research, wireframes, prototypes and pixel-perfect systems that feel effortless.",
+    href: "/business-website-development#design",
   },
   {
     number: "03",
     name: "3D & Interactive",
     description:
       "Interactive 3D experiences, product visuals and immersive scenes that add depth and memorability to a digital presence.",
+    href: "/3d-web-development",
   },
   {
     number: "04",
     name: "Creative Animations",
     description:
       "Scroll-driven storytelling, micro-interactions and motion graphics that guide attention and give every page a distinctive rhythm.",
+    href: "/3d-web-development#animation",
   },
   {
     number: "05",
     name: "Performance & SEO",
     description:
       "Technical optimisation for speed, accessibility and search visibility, so the site loads fast and reaches the people who matter.",
+    href: "/web-developer-kalaburagi",
   },
 ];
 
@@ -77,6 +84,16 @@ export function ServicesSection() {
               >
                 {service.description}
               </p>
+              <Link
+                href={service.href}
+                className="group mt-2 inline-flex w-fit items-center gap-2 text-xs font-medium uppercase tracking-widest text-[#0C0C0C] opacity-70 underline decoration-[#0C0C0C]/25 underline-offset-8 transition-opacity hover:opacity-100"
+              >
+                Learn more
+                <ArrowUpRight
+                  aria-hidden
+                  className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                />
+              </Link>
             </div>
           </FadeIn>
         ))}

@@ -143,6 +143,35 @@
   color: #bbccd7;
 }
 
+/* Nested spans inside a gradient heading must restore a solid fill,
+   otherwise -webkit-text-fill-color: transparent is inherited and the
+   text becomes invisible. */
+.hero-heading span {
+  -webkit-text-fill-color: currentColor;
+  background: none;
+  -webkit-background-clip: border-box;
+  background-clip: border-box;
+}
+
 .nextjs-portal {
   display: none !important;
+}
+
+/* Respect visitors who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Visible focus ring for keyboard users across the whole site. */
+:focus-visible {
+  outline: 2px solid #d7e2ea;
+  outline-offset: 3px;
+  border-radius: 4px;
 }
