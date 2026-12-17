@@ -13,39 +13,62 @@ const kanit = Kanit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sudarshan.portfolio"),
-  title: "SUDARSHAN -- Creative Website Developer",
+  metadataBase: new URL("https://sudarshan-mywebsite-0d96.vercel.app"),
+
+  title: {
+    default: "Sudarshan | Creative Website Developer",
+    template: "%s | Sudarshan",
+  },
+
   description:
-    "SUDARSHAN is a creative website developer building modern business websites, premium UI/UX, interactive 3D experiences and high-performance web experiences.",
+    "I'm Sudarshan, a creative website developer building modern, premium, interactive and visually stunning digital experiences.",
+
   alternates: { canonical: "/" },
+
   verification: {
     google: "GCehr-AOLObgOar4axivq49cfaFa0wZ6Nevdg7DuYoc",
   },
   other: {
     "msvalidate.01": "B00B4C39B0B999ADD497BBA5A57B1214",
   },
+
   openGraph: {
-    title: "SUDARSHAN -- Creative Website Developer",
-    description:
-      "I build digital experiences that stand out. Modern business websites, premium UI/UX, interactive 3D and high-performance development.",
-    url: "https://sudarshan.portfolio",
-    siteName: "SUDARSHAN",
     type: "website",
-    images: [{ url: "/avatar.jpg", width: 1200, height: 1200, alt: "Sudarshan" }],
+    url: "https://sudarshan-mywebsite-0d96.vercel.app/",
+    title: "Sudarshan | Creative Website Developer",
+    description:
+      "I build digital experiences that stand out. Explore my portfolio of modern websites, creative development and interactive digital experiences.",
+    siteName: "Sudarshan Portfolio",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Sudarshan - Creative Website Developer Portfolio",
+      },
+    ],
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "SUDARSHAN -- Creative Website Developer",
+    title: "Sudarshan | Creative Website Developer",
     description: "I build digital experiences that stand out.",
-    images: ["/avatar.jpg"],
+    images: ["/og-image.png"],
   },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
   icons: {
     icon: [
       { url: "/icon.jpg", type: "image/jpeg", sizes: "512x512" },
       { url: "/favicon.ico", sizes: "any" },
     ],
     apple: [{ url: "/icon.jpg", sizes: "180x180" }],
-  },};
+  },
+};
 
 export default function RootLayout({
   children,
