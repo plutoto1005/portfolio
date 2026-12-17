@@ -21,6 +21,9 @@ export const metadata: Metadata = {
   verification: {
     google: "GCehr-AOLObgOar4axivq49cfaFa0wZ6Nevdg7DuYoc",
   },
+  other: {
+    "msvalidate.01": "B00B4C39B0B999ADD497BBA5A57B1214",
+  },
   openGraph: {
     title: "SUDARSHAN -- Creative Website Developer",
     description:
