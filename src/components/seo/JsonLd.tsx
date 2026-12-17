@@ -46,11 +46,70 @@ export function PersonSchema() {
       "Web animation",
       "Technical SEO",
       "Web performance optimisation",
+      "Website creation",
+      "Website redesign",
+      "Website maintenance",
     ],
+    hasOccupation: {
+      "@type": "Occupation",
+      name: "Creative Website Developer",
+      occupationLocation: {
+        "@type": "City",
+        name: "Kalaburagi",
+      },
+      skills: [
+        "Website creation",
+        "Website redesign",
+        "UI/UX design",
+        "3D web development",
+        "Technical SEO",
+      ],
+    },
     worksFor: {
       "@type": "Organization",
       name: SITE_NAME,
       url: SITE_URL,
+    },
+  };
+
+  return <JsonLd data={schema} />;
+}
+
+/**
+ * WebPage schema for the individual routes. Gives each page an explicit
+ * primary entity and its breadcrumb trail.
+ */
+export function WebPageSchema({
+  name,
+  description,
+  path,
+  breadcrumbs,
+  type = "WebPage",
+}: {
+  name: string;
+  description: string;
+  path: string;
+  breadcrumbs: { name: string; path: string }[];
+  type?: "WebPage" | "CollectionPage";
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": type,
+    "@id": `${PAGE_URL(path)}#webpage`,
+    url: PAGE_URL(path),
+    name,
+    description,
+    isPartOf: { "@id": WEBSITE_ID },
+    about: { "@id": PERSON_ID },
+    inLanguage: "en-IN",
+    breadcrumb: {
+      "@type": "BreadcrumbList",
+      itemListElement: breadcrumbs.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.name,
+        item: PAGE_URL(item.path),
+      })),
     },
   };
 

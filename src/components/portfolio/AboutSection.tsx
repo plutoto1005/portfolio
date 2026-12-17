@@ -41,7 +41,7 @@ const DECOR = {
 };
 
 const ABOUT_TEXT =
-  "I'm Sudarshan, a creative website developer based in Kalaburagi, Karnataka. I build business websites, restaurant websites and interactive 3D experiences, combining thoughtful UI/UX, clean development and search-friendly structure so every site looks exceptional, loads fast and works flawlessly on every device.";
+  "I'm Sudarshan, a creative website developer and website creator based in Kalaburagi, Karnataka. I build business websites, restaurant websites and interactive 3D experiences, combining thoughtful UI/UX, clean development and search-friendly structure so every site looks exceptional, loads fast and works flawlessly on every device.";
 
 export function AboutSection() {
   return (

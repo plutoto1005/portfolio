@@ -11,6 +11,7 @@ import {
   PersonSchema,
   ProfessionalServiceSchema,
   ServiceSchema,
+  WebPageSchema,
   WebSiteSchema,
 } from "@/components/seo/JsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -56,6 +57,13 @@ const FAQS = [
 export default function BusinessWebsiteDevelopmentPage() {
   return (
     <>
+      <WebPageSchema
+        name="Business Website Development Services"
+        description="Custom business website development in Kalaburagi: clear information architecture, premium UI/UX, fast Core Web Vitals and search-friendly builds that turn visitors into enquiries."
+        path="/business-website-development"
+        type="WebPage"
+        breadcrumbs={[{ name: "Home", path: "/" }, { name: "Business Website Development", path: "/business-website-development" }]}
+      />
       <PersonSchema />
       <WebSiteSchema />
       <ProfessionalServiceSchema />
@@ -84,7 +92,7 @@ export default function BusinessWebsiteDevelopmentPage() {
           eyebrow="Service"
           title="Business website"
           highlighted="development"
-          intro="A business website has one job: make a visitor believe you are credible and give them a clear next step. I design and build business sites around that goal, with sharp copy hierarchy, premium interface work and performance tuned so the page stays fast on a mid-range phone."
+          intro="A business website has one job: make a visitor believe you are credible and give them a clear next step. As a website creator serving Kalaburagi and businesses across Karnataka, I design and build business sites around that goal, with sharp copy hierarchy, premium interface work and performance tuned so the page stays fast on a mid-range phone."
           meta={[
             { label: "Typical scope", value: "5 to 12 pages" },
             { label: "Typical timeline", value: "2 to 4 weeks" },

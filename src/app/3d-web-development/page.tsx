@@ -13,6 +13,7 @@ import {
   PersonSchema,
   ProfessionalServiceSchema,
   ServiceSchema,
+  WebPageSchema,
   WebSiteSchema,
 } from "@/components/seo/JsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -58,6 +59,13 @@ const FAQS = [
 export default function ThreeDWebDevelopmentPage() {
   return (
     <>
+      <WebPageSchema
+        name="3D Web Development & Interactive Experiences"
+        description="3D web development with WebGL scenes, product visualisers, scroll-driven animation and interactive storytelling that gives your brand a memorable, high-performance digital presence."
+        path="/3d-web-development"
+        type="WebPage"
+        breadcrumbs={[{ name: "Home", path: "/" }, { name: "3D Web Development", path: "/3d-web-development" }]}
+      />
       <PersonSchema />
       <WebSiteSchema />
       <ProfessionalServiceSchema />
@@ -86,7 +94,7 @@ export default function ThreeDWebDevelopmentPage() {
           eyebrow="Service"
           title="3D web development"
           highlighted="and interactive experiences"
-          intro="Most websites are read. A good 3D website is explored. I build interactive 3D scenes, product visualisers and scroll-driven experiences that give a brand something to remember, while keeping the page genuinely fast, accessible and fully indexable by search engines."
+          intro="Most websites are read. A good 3D website is explored. As a web creator working in Kalaburagi, I build interactive 3D scenes, product visualisers and scroll-driven experiences that give a brand something to remember, while keeping the page genuinely fast, accessible and fully indexable by search engines."
           meta={[
             { label: "Core tech", value: "Three.js and WebGL" },
             { label: "Motion", value: "GSAP and ScrollTrigger" },

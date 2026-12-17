@@ -24,7 +24,7 @@ export function ServiceDirectory() {
             className="hero-heading font-black uppercase leading-none tracking-tight"
             style={{ fontSize: "clamp(1.8rem, 5vw, 3.5rem)" }}
           >
-            Specialist service pages
+            What this website creator delivers
           </h2>
         </FadeIn>
 

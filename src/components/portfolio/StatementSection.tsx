@@ -23,7 +23,8 @@ export function StatementSection() {
             style={{ fontSize: "clamp(0.8rem, 1.6vw, 1.25rem)" }}
           >
             Modern business websites, premium UI/UX, interactive 3D and
-            high-performance development for brands that refuse to blend in.
+            high-performance development from an independent website creator
+            serving Kalaburagi, Karnataka and brands across India.
           </p>
         </FadeIn>
       </div>

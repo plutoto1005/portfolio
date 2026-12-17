@@ -36,7 +36,7 @@ export type RouteMeta = {
 export const ROUTES: RouteMeta[] = [
   {
     path: "/",
-    title: "Creative Website Developer | Business, Restaurant & 3D Websites",
+    title: "Website Creator in Kalaburagi | Business, Restaurant & 3D Websites",
     description:
       "Creative website developer in Kalaburagi building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
     priority: 1,
@@ -68,7 +68,7 @@ export const ROUTES: RouteMeta[] = [
   },
   {
     path: "/web-developer-kalaburagi",
-    title: "Web Developer in Kalaburagi | Website Design & Development",
+    title: "Website Creator in Kalaburagi | Web Developer & Designer",
     description:
       "Looking for a web developer in Kalaburagi? Sudarshan builds business, restaurant and 3D websites for local brands with fast, mobile-first and SEO-ready development.",
     priority: 0.8,

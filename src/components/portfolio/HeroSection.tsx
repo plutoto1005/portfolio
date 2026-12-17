@@ -81,8 +81,9 @@ export function HeroSection() {
             className="max-w-[160px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[220px] md:max-w-[260px]"
             style={{ fontSize: "clamp(0.75rem, 1.4vw, 1.5rem)" }}
           >
-            Business websites, restaurant websites and interactive 3D
-            experiences built to be fast, memorable and search-ready
+            A website creator in Kalaburagi building business websites,
+            restaurant websites and interactive 3D experiences that are fast,
+            memorable and search-ready
           </p>
         </FadeIn>
         <FadeIn y={20} delay={0.5}>

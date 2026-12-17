@@ -9,6 +9,7 @@ import {
   ItemListSchema,
   PersonSchema,
   ProfessionalServiceSchema,
+  WebPageSchema,
   WebSiteSchema,
 } from "@/components/seo/JsonLd";
 import { SERVICE_DIRECTORY } from "@/lib/site";
@@ -16,6 +17,13 @@ import { SERVICE_DIRECTORY } from "@/lib/site";
 export default function Home() {
   return (
     <main className="w-full overflow-x-clip bg-[#0C0C0C]">
+      <WebPageSchema
+        name="Creative Website Developer | Business, Restaurant & 3D Websites"
+        description="Creative website developer in Kalaburagi building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google."
+        path="/"
+        type="CollectionPage"
+        breadcrumbs={[{ name: "Home", path: "/" }]}
+      />
       <PersonSchema />
       <WebSiteSchema />
       <ProfessionalServiceSchema />

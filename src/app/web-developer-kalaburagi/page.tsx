@@ -13,6 +13,7 @@ import {
   PersonSchema,
   ProfessionalServiceSchema,
   ServiceSchema,
+  WebPageSchema,
   WebSiteSchema,
 } from "@/components/seo/JsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -21,13 +22,23 @@ import { ContactButton } from "@/components/portfolio/ContactButton";
 const PATH = "/web-developer-kalaburagi";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Web Developer in Kalaburagi | Website Design & Build",
+  title: "Website Creator in Kalaburagi | Web Developer & Designer",
   description:
-    "Looking for a web developer in Kalaburagi? Sudarshan builds business, restaurant and 3D websites for local brands with fast, mobile-first, SEO-ready development and hands-on support.",
+    "Looking for a website creator or web developer in Kalaburagi? Sudarshan builds business, restaurant and 3D websites for local brands with fast, mobile-first, SEO-ready development and hands-on support.",
   path: PATH,
 });
 
 const FAQS = [
+  {
+    question: "Are you a website creator in Kalaburagi?",
+    answer:
+      "Yes. I am Sudarshan, an independent website developer and creative designer based in Kalaburagi, Karnataka. I build websites for businesses, restaurants and studios in the city and across the surrounding region, and I work with clients further afield remotely. If you are looking for a web creator near Gulbarga, or a website creator in Kalaburagi who can also handle the design and the search engine side, this is exactly what I do.",
+  },
+  {
+    question: "What is the difference between a web creator and a website designer?",
+    answer:
+      "In practice I do both, and I would argue the distinction matters less than people think. A website creator builds the working site, which means the code, the layout, the responsiveness and the hosting. A website designer focuses on how it looks and how it feels to use, which means the type, the colour, the spacing and the interaction. A site that is only designed will not work, and a site that is only coded will not be pleasant to use, so I handle both together rather than splitting them into separate handoffs.",
+  },
   {
     question: "Do you work with clients outside Kalaburagi?",
     answer:
@@ -58,6 +69,13 @@ const FAQS = [
 export default function WebDeveloperKalaburagiPage() {
   return (
     <>
+      <WebPageSchema
+        name="Web Developer in Kalaburagi | Website Design & Build"
+        description="Looking for a website creator or web developer in Kalaburagi? Sudarshan builds business, restaurant and 3D websites for local brands with fast, mobile-first, SEO-ready development and hands-on support."
+        path="/web-developer-kalaburagi"
+        type="WebPage"
+        breadcrumbs={[{ name: "Home", path: "/" }, { name: "Web Developer in Kalaburagi", path: "/web-developer-kalaburagi" }]}
+      />
       <PersonSchema />
       <WebSiteSchema />
       <ProfessionalServiceSchema />
@@ -86,7 +104,7 @@ export default function WebDeveloperKalaburagiPage() {
           eyebrow="Local service"
           title="Web developer in"
           highlighted="Kalaburagi, Karnataka"
-          intro="I am Sudarshan, a creative website developer based in Kalaburagi. I build websites for businesses, restaurants and studios around Kalaburagi and across Karnataka, with a focus on the three things that decide whether a local site works: it loads fast on a phone, it looks credible enough to win trust, and it is actually findable in local search."
+          intro="I am Sudarshan, a creative website developer and website creator based in Kalaburagi, Karnataka. If you are searching for a website creator in Kalaburagi or a web developer near Gulbarga, I build sites for businesses, restaurants and studios across the region with a focus on the three things that decide whether a local site works: it loads fast on a phone, it looks credible enough to win trust, and it is actually findable in local search."
           meta={[
             { label: "Based in", value: "Kalaburagi, Karnataka" },
             { label: "Working with", value: "Local and remote clients" },
@@ -239,6 +257,77 @@ export default function WebDeveloperKalaburagiPage() {
               </li>
             ))}
           </ol>
+        </ServiceSection>
+
+        <ServiceSection
+          id="local-services"
+          eyebrow="Local services"
+          heading="What a website creator in Kalaburagi can do for your business"
+          tone="light"
+        >
+          <p>
+            Searching for a website creator in Kalaburagi usually means one of
+            three things. You may need a site built from scratch. You may have
+            a site already and want it rebuilt, redesigned or made faster. Or
+            you may need someone who can maintain what you have and keep it
+            current. All three are part of what I do, and the honest difference
+            between them is how much of the work is new construction versus
+            improvement.
+          </p>
+          <h3
+            className="pt-6 font-medium uppercase leading-tight text-[#0C0C0C]"
+            style={{ fontSize: "clamp(1.1rem, 2.2vw, 1.6rem)" }}
+          >
+            Website creation from scratch
+          </h3>
+          <p>
+            A complete build for a business that has no online presence yet.
+            That covers strategy, page structure, copy direction, visual
+            design, responsive development, the search engine groundwork and
+            the launch itself, so you end up with a site you can actually
+            maintain rather than a set of files you cannot.
+          </p>
+          <h3
+            className="pt-6 font-medium uppercase leading-tight text-[#0C0C0C]"
+            style={{ fontSize: "clamp(1.1rem, 2.2vw, 1.6rem)" }}
+          >
+            Redesign and rebuild of an existing site
+          </h3>
+          <p>
+            If you already have a website that feels dated, slow or
+            confusing, it can usually be improved faster and for less than a
+            full rebuild. I audit what is there, explain what is genuinely
+            holding it back and rebuild the parts that matter, keeping
+            whatever already works. If the underlying code is poor, I will
+            tell you honestly whether patching it is worth it or a rewrite
+            would serve you better.
+          </p>
+          <h3
+            className="pt-6 font-medium uppercase leading-tight text-[#0C0C0C]"
+            style={{ fontSize: "clamp(1.1rem, 2.2vw, 1.6rem)" }}
+          >
+            Speed, mobile and search fixes
+          </h3>
+          <p>
+            Often the most valuable work is the least visible. A site that
+            loads in three seconds instead of nine, renders properly on a
+            phone, has the correct metadata, and is actually indexed by
+            Google will usually outperform a redesign. If that is all you
+            need, it is also the least expensive place to start.
+          </p>
+          <h3
+            className="pt-6 font-medium uppercase leading-tight text-[#0C0C0C]"
+            style={{ fontSize: "clamp(1.1rem, 2.2vw, 1.6rem)" }}
+          >
+            Ongoing maintenance and updates
+          </h3>
+          <p>
+            A website is not a finished object. It needs content updates,
+            dependency updates, uptime monitoring and occasional additions.
+            I offer ongoing support for clients who would rather not manage
+            that themselves, and a proper handover for clients who would
+            rather do it in house.
+          </p>
         </ServiceSection>
 
         <ServiceSection
