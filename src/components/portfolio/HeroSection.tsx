@@ -78,12 +78,10 @@ export function HeroSection() {
       <div className="mt-auto flex items-end justify-between gap-6 px-6 pb-7 sm:pb-8 md:px-10 md:pb-10">
         <FadeIn y={20} delay={0.35}>
           <p
-            className="max-w-[160px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[220px] md:max-w-[260px]"
-            style={{ fontSize: "clamp(0.75rem, 1.4vw, 1.5rem)" }}
+            className="max-w-[220px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[300px] md:max-w-[360px]"
+            style={{ fontSize: "clamp(0.68rem, 1.05vw, 1.05rem)" }}
           >
-            A website creator in Kalaburagi building business websites,
-            restaurant websites and interactive 3D experiences that are fast,
-            memorable and search-ready
+            Website creator in Kalaburagi
           </p>
         </FadeIn>
         <FadeIn y={20} delay={0.5}>

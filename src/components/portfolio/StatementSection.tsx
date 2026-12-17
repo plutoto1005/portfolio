@@ -27,6 +27,16 @@ export function StatementSection() {
             serving Kalaburagi, Karnataka and brands across India.
           </p>
         </FadeIn>
+
+        <FadeIn y={20} delay={0.22}>
+          <p
+            className="max-w-[560px] font-light leading-relaxed text-[#D7E2EA]/55"
+            style={{ fontSize: "clamp(0.85rem, 1.3vw, 1.05rem)" }}
+          >
+            I build business websites, restaurant websites and interactive 3D
+            experiences that are fast, memorable and search-ready.
+          </p>
+        </FadeIn>
       </div>
     </section>
   );
