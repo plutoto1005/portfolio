@@ -6,7 +6,6 @@ export const OWNER = {
   name: "Sudarshan",
   role: "Creative Website Developer",
   email: "sudarshan.sr23@gmail.com",
-  location: "Kalaburagi, Karnataka, India",
   description:
     "Creative website developer building business websites, premium UI/UX, interactive 3D websites and animated digital experiences.",
 } as const;
@@ -17,7 +16,7 @@ export const PRIMARY_KEYWORDS = [
   "restaurant website design",
   "3D web development",
   "UI/UX design",
-  "website developer in Kalaburagi",
+  "website creator",
   "web animation and interactive experiences",
 ] as const;
 
@@ -36,9 +35,9 @@ export type RouteMeta = {
 export const ROUTES: RouteMeta[] = [
   {
     path: "/",
-    title: "Website Creator in Kalaburagi | Business, Restaurant & 3D Websites",
+    title: "Website Creator | Business, Restaurant & 3D Websites",
     description:
-      "Creative website developer in Kalaburagi building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
+      "Creative website developer building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
     priority: 1,
     changeFrequency: "monthly",
   },
@@ -82,7 +81,7 @@ export const NAV_LINKS = [
   { label: "Business Sites", href: "/business-website-development" },
   { label: "Restaurant Sites", href: "/restaurant-website-design" },
   { label: "3D Web", href: "/3d-web-development" },
-  { label: "Kalaburagi", href: "/web-developer-kalaburagi" },
+  { label: "Local SEO", href: "/web-developer-kalaburagi" },
   { label: "Contact", href: "/#contact" },
 ] as const;
 
@@ -107,9 +106,9 @@ export const SERVICE_DIRECTORY = [
   },
   {
     href: "/web-developer-kalaburagi",
-    label: "Web Developer in Kalaburagi",
+    label: "Local SEO & Web Development",
     blurb:
-      "Local SEO, fast hosting and hands-on collaboration for brands around Kalaburagi.",
+      "Local search visibility, fast hosting and hands-on collaboration for growing brands.",
   },
 ] as const;
 

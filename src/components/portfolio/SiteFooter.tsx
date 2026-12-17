@@ -34,10 +34,12 @@ export function SiteFooter() {
                   >
                     {route.path === "/"
                       ? "Home"
-                      : route.path
-                          .replace(/^\//, "")
-                          .replace(/-/g, " ")
-                          .replace(/\b\w/g, (c) => c.toUpperCase())}
+                      : route.path === "/web-developer-kalaburagi"
+                        ? "Local SEO & Web Development"
+                        : route.path
+                            .replace(/^\//, "")
+                            .replace(/-/g, " ")
+                            .replace(/\b\w/g, (c) => c.toUpperCase())}
                   </Link>
                 </li>
               ))}
@@ -58,7 +60,7 @@ export function SiteFooter() {
                 </a>
               </li>
               <li className="font-light text-[#D7E2EA]/60">
-                Kalaburagi, Karnataka, India
+                Available for projects worldwide
               </li>
             </ul>
           </div>

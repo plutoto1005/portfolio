@@ -19,7 +19,7 @@ export default function Home() {
     <main className="w-full overflow-x-clip bg-[#0C0C0C]">
       <WebPageSchema
         name="Creative Website Developer | Business, Restaurant & 3D Websites"
-        description="Creative website developer in Kalaburagi building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google."
+        description="Creative website developer building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google."
         path="/"
         type="CollectionPage"
         breadcrumbs={[{ name: "Home", path: "/" }]}

@@ -81,7 +81,7 @@ export function HeroSection() {
             className="max-w-[220px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[300px] md:max-w-[360px]"
             style={{ fontSize: "clamp(0.68rem, 1.05vw, 1.05rem)" }}
           >
-            Website creator in Kalaburagi
+            Website creator
           </p>
         </FadeIn>
         <FadeIn y={20} delay={0.5}>

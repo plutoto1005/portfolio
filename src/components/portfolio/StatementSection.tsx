@@ -24,7 +24,7 @@ export function StatementSection() {
           >
             Modern business websites, premium UI/UX, interactive 3D and
             high-performance development from an independent website creator
-            serving Kalaburagi, Karnataka and brands across India.
+            working with brands across India and beyond.
           </p>
         </FadeIn>
 

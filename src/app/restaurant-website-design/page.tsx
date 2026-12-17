@@ -24,7 +24,7 @@ const PATH = "/restaurant-website-design";
 export const metadata: Metadata = buildPageMetadata({
   title: "Restaurant Website Design | Menus, Reservations & Ordering",
   description:
-    "Restaurant website design in Kalaburagi: photo-led menus, table reservations, online ordering, Google-friendly local SEO and a mobile experience built to fill tables.",
+    "Restaurant website design: photo-led menus, table reservations, online ordering, Google-friendly local SEO and a mobile experience built to fill tables.",
   path: PATH,
 });
 
@@ -61,7 +61,7 @@ export default function RestaurantWebsiteDesignPage() {
     <>
       <WebPageSchema
         name="Restaurant Website Design | Menus, Reservations & Ordering"
-        description="Restaurant website design in Kalaburagi: photo-led menus, table reservations, online ordering, Google-friendly local SEO and a mobile experience built to fill tables."
+        description="Restaurant website design: photo-led menus, table reservations, online ordering, Google-friendly local SEO and a mobile experience built to fill tables."
         path="/restaurant-website-design"
         type="WebPage"
         breadcrumbs={[{ name: "Home", path: "/" }, { name: "Restaurant Website Design", path: "/restaurant-website-design" }]}
@@ -94,7 +94,7 @@ export default function RestaurantWebsiteDesignPage() {
           eyebrow="Service"
           title="Restaurant website"
           highlighted="design"
-          intro="A restaurant website has a narrow job: make someone hungry, answer the practical questions, and get them to book or order. I work as a website creator for restaurants in Kalaburagi and beyond, building sites that lead with food, work on a phone in one hand, and are structured so your venue appears when people nearby are searching for somewhere to eat tonight."
+          intro="A restaurant website has a narrow job: make someone hungry, answer the practical questions, and get them to book or order. I work as a website creator for restaurants, building sites that lead with food, work on a phone in one hand, and are structured so your venue appears when people nearby are searching for somewhere to eat tonight."
           meta={[
             { label: "Key features", value: "Menu, bookings, orders" },
             { label: "Typical timeline", value: "2 to 3 weeks" },
@@ -251,9 +251,9 @@ export default function RestaurantWebsiteDesignPage() {
             },
             {
               href: "/web-developer-kalaburagi",
-              title: "Web Developer in Kalaburagi",
+              title: "Local SEO & Web Development",
               description:
-                "Local hosting, support and search visibility for restaurants and businesses around Kalaburagi.",
+                "Hosting, support and search visibility for restaurants and local businesses.",
             },
           ]}
         />

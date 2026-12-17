@@ -17,12 +17,12 @@ export const metadata: Metadata = {
 
   title: {
     default:
-      "Website Creator in Kalaburagi | Business, Restaurant & 3D Websites",
+      "Website Creator | Business, Restaurant & 3D Websites",
     template: "%s | Sudarshan",
   },
 
   description:
-    "Creative website developer in Kalaburagi building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
+    "Creative website developer building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
 
   alternates: { canonical: "https://sudarshan-mywebsite-0d96.vercel.app" },
 
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://sudarshan-mywebsite-0d96.vercel.app/",
-    title: "Website Creator in Kalaburagi | Business, Restaurant & 3D Websites",
+    title: "Website Creator | Business, Restaurant & 3D Websites",
     description:
-      "I build digital experiences that stand out. Business websites, restaurant websites, premium UI/UX and interactive 3D development by Sudarshan, a creative website developer in Kalaburagi.",
+      "I build digital experiences that stand out. Business websites, restaurant websites, premium UI/UX and interactive 3D development by Sudarshan.",
     siteName: "Sudarshan Portfolio",
     images: [
       {
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Website Creator in Kalaburagi | Business, Restaurant & 3D Websites",
+    title: "Website Creator | Business, Restaurant & 3D Websites",
     description:
       "Business websites, restaurant websites and interactive 3D experiences built to be fast, memorable and search-ready.",
     images: ["/og-image.png"],

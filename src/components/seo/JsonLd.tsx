@@ -31,12 +31,6 @@ export function PersonSchema() {
     email: `mailto:${OWNER.email}`,
     url: SITE_URL,
     image: `${SITE_URL}/avatar-512.png`,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Kalaburagi",
-      addressRegion: "Karnataka",
-      addressCountry: "IN",
-    },
     knowsAbout: [
       "Business website development",
       "Restaurant website design",
@@ -53,10 +47,6 @@ export function PersonSchema() {
     hasOccupation: {
       "@type": "Occupation",
       name: "Creative Website Developer",
-      occupationLocation: {
-        "@type": "City",
-        name: "Kalaburagi",
-      },
       skills: [
         "Website creation",
         "Website redesign",
@@ -128,7 +118,7 @@ export function WebSiteSchema() {
     "@id": WEBSITE_ID,
     url: SITE_URL,
     name: SITE_NAME,
-    description: `Portfolio of ${OWNER.name}, ${OWNER.role.toLowerCase()} based in ${OWNER.location}.`,
+    description: `Portfolio of ${OWNER.name}, ${OWNER.role.toLowerCase()} building business, restaurant and interactive 3D websites.`,
     inLanguage: "en-IN",
     publisher: { "@id": PERSON_ID },
     author: { "@id": PERSON_ID },
@@ -155,9 +145,8 @@ export function ProfessionalServiceSchema() {
     founder: { "@id": PERSON_ID },
     founderCrawlable: true,
     areaServed: [
-      { "@type": "City", name: "Kalaburagi" },
-      { "@type": "State", name: "Karnataka" },
       { "@type": "Country", name: "India" },
+      { "@type": "Place", name: "Worldwide" },
     ],
     serviceType: [
       "Business Website Development",
@@ -167,12 +156,6 @@ export function ProfessionalServiceSchema() {
       "Web Animation",
       "Technical SEO",
     ],
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Kalaburagi",
-      addressRegion: "Karnataka",
-      addressCountry: "IN",
-    },
     availableLanguage: ["en", "kn", "hi"],
   };
 
@@ -228,8 +211,8 @@ export function ServiceSchema({
     url: PAGE_URL(path),
     provider: { "@id": `${SITE_URL}/#service` },
     areaServed: [
-      { "@type": "City", name: "Kalaburagi" },
       { "@type": "Country", name: "India" },
+      { "@type": "Place", name: "Worldwide" },
     ],
     availableLanguage: ["en"],
   };

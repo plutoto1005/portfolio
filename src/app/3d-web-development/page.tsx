@@ -94,7 +94,7 @@ export default function ThreeDWebDevelopmentPage() {
           eyebrow="Service"
           title="3D web development"
           highlighted="and interactive experiences"
-          intro="Most websites are read. A good 3D website is explored. As a web creator working in Kalaburagi, I build interactive 3D scenes, product visualisers and scroll-driven experiences that give a brand something to remember, while keeping the page genuinely fast, accessible and fully indexable by search engines."
+          intro="Most websites are read. A good 3D website is explored. As a web creator, I build interactive 3D scenes, product visualisers and scroll-driven experiences that give a brand something to remember, while keeping the page genuinely fast, accessible and fully indexable by search engines."
           meta={[
             { label: "Core tech", value: "Three.js and WebGL" },
             { label: "Motion", value: "GSAP and ScrollTrigger" },
@@ -253,9 +253,9 @@ export default function ThreeDWebDevelopmentPage() {
             },
             {
               href: "/web-developer-kalaburagi",
-              title: "Web Developer in Kalaburagi",
+              title: "Local SEO & Web Development",
               description:
-                "Local collaboration, hosting and support for brands around Kalaburagi and Karnataka.",
+                "Local collaboration, hosting and ongoing support for businesses and studios.",
             },
           ]}
         />

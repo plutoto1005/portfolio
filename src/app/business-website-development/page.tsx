@@ -22,7 +22,7 @@ const PATH = "/business-website-development";
 export const metadata: Metadata = buildPageMetadata({
   title: "Business Website Development Services",
   description:
-    "Custom business website development in Kalaburagi: clear information architecture, premium UI/UX, fast Core Web Vitals and search-friendly builds that turn visitors into enquiries.",
+    "Custom business website development: clear information architecture, premium UI/UX, fast Core Web Vitals and search-friendly builds that turn visitors into enquiries.",
   path: PATH,
 });
 
@@ -59,7 +59,7 @@ export default function BusinessWebsiteDevelopmentPage() {
     <>
       <WebPageSchema
         name="Business Website Development Services"
-        description="Custom business website development in Kalaburagi: clear information architecture, premium UI/UX, fast Core Web Vitals and search-friendly builds that turn visitors into enquiries."
+        description="Custom business website development: clear information architecture, premium UI/UX, fast Core Web Vitals and search-friendly builds that turn visitors into enquiries."
         path="/business-website-development"
         type="WebPage"
         breadcrumbs={[{ name: "Home", path: "/" }, { name: "Business Website Development", path: "/business-website-development" }]}
@@ -92,7 +92,7 @@ export default function BusinessWebsiteDevelopmentPage() {
           eyebrow="Service"
           title="Business website"
           highlighted="development"
-          intro="A business website has one job: make a visitor believe you are credible and give them a clear next step. As a website creator serving Kalaburagi and businesses across Karnataka, I design and build business sites around that goal, with sharp copy hierarchy, premium interface work and performance tuned so the page stays fast on a mid-range phone."
+          intro="A business website has one job: make a visitor believe you are credible and give them a clear next step. As an independent website creator, I design and build business sites around that goal, with sharp copy hierarchy, premium interface work and performance tuned so the page stays fast on a mid-range phone."
           meta={[
             { label: "Typical scope", value: "5 to 12 pages" },
             { label: "Typical timeline", value: "2 to 4 weeks" },
@@ -270,9 +270,9 @@ export default function BusinessWebsiteDevelopmentPage() {
             },
             {
               href: "/web-developer-kalaburagi",
-              title: "Web Developer in Kalaburagi",
+              title: "Local SEO & Web Development",
               description:
-                "Local collaboration, hosting support and search visibility for brands around Kalaburagi and Karnataka.",
+                "Working with local brands on hosting support, search visibility and hands-on collaboration.",
             },
           ]}
         />
