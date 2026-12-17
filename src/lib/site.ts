@@ -51,25 +51,33 @@ export const ROUTES: RouteMeta[] = [
   },
   {
     path: "/restaurant-website-design",
-    title: "Restaurant Website Design | Menus, Reservations & Orders",
+    title: "Restaurant Website Design | Menus & Reservations",
     description:
-      "Restaurant website design with photo-led menus, table reservations, online ordering and Google-friendly local SEO built to fill tables and drive walk-ins.",
+      "Restaurant website design with photo-led menus, table reservations, online ordering and local SEO built to fill tables and drive walk-ins.",
     priority: 0.9,
     changeFrequency: "monthly",
   },
   {
     path: "/3d-web-development",
-    title: "3D Web Development & Interactive Web Experiences",
+    title: "3D Web Development | Interactive Web Experiences",
     description:
-      "3D web development with WebGL scenes, product visualisers, scroll-driven animation and interactive storytelling that gives your brand a memorable digital presence.",
+      "3D web development with WebGL scenes, product visualisers, scroll-driven animation and interactive storytelling that performs.",
     priority: 0.9,
     changeFrequency: "monthly",
   },
   {
-    path: "/web-developer-kalaburagi",
-    title: "Website Creator in Kalaburagi | Web Developer & Designer",
+    path: "/contact",
+    title: "Contact | Website Creator Sudarshan",
     description:
-      "Looking for a web developer in Kalaburagi? Sudarshan builds business, restaurant and 3D websites for local brands with fast, mobile-first and SEO-ready development.",
+      "Start a project with Sudarshan, a creative website developer building business, restaurant and 3D websites. Send your brief and get a clear plan back.",
+    priority: 0.7,
+    changeFrequency: "yearly",
+  },
+  {
+    path: "/web-developer-kalaburagi",
+    title: "Website Creator in Kalaburagi | Sudarshan",
+    description:
+      "Looking for a web developer in Kalaburagi? Sudarshan builds fast, mobile-first business, restaurant and 3D websites that are structured to rank.",
     priority: 0.8,
     changeFrequency: "monthly",
   },
@@ -82,7 +90,8 @@ export const NAV_LINKS = [
   { label: "Restaurant Sites", href: "/restaurant-website-design" },
   { label: "3D Web", href: "/3d-web-development" },
   { label: "Local SEO", href: "/web-developer-kalaburagi" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Insights", href: "/blog" },
+  { label: "Contact", href: "/contact" },
 ] as const;
 
 export const SERVICE_DIRECTORY = [

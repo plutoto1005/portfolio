@@ -22,9 +22,9 @@ import { ContactButton } from "@/components/portfolio/ContactButton";
 const PATH = "/3d-web-development";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "3D Web Development & Interactive Experiences",
+  title: "3D Web Development | Interactive Experiences",
   description:
-    "3D web development with WebGL scenes, product visualisers, scroll-driven animation and interactive storytelling that gives your brand a memorable, high-performance digital presence.",
+    "3D web development with WebGL scenes, product visualisers, scroll-driven animation and interactive storytelling that performs.",
   path: PATH,
 });
 
@@ -257,7 +257,13 @@ export default function ThreeDWebDevelopmentPage() {
               description:
                 "Local collaboration, hosting and ongoing support for businesses and studios.",
             },
-          ]}
+                      {
+              href: "/blog",
+              title: "Insights & Guides",
+              description:
+                "Practical guides on hiring a website creator, page speed, local SEO and building 3D experiences that stay fast.",
+            },
+]}
         />
 
         <CtaBand

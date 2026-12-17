@@ -24,7 +24,17 @@ export function PageHeader({ breadcrumbs }: PageHeaderProps) {
             Sudarshan
           </Link>
           <ul className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            {NAV_LINKS.slice(0, 2).map((link) => (
+            {NAV_LINKS.slice(0, 3).map((link) => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className="text-xs font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity duration-200 hover:opacity-70 md:text-sm"
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+            {NAV_LINKS.filter((link) => link.href === "/blog").map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
@@ -36,7 +46,7 @@ export function PageHeader({ breadcrumbs }: PageHeaderProps) {
             ))}
             <li>
               <Link
-                href="/#contact"
+                href="/contact"
                 className="text-xs font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity duration-200 hover:opacity-70 md:text-sm"
               >
                 Contact

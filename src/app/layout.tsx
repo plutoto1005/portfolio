@@ -15,11 +15,7 @@ const kanit = Kanit({
 export const metadata: Metadata = {
   metadataBase: new URL("https://sudarshan-mywebsite-0d96.vercel.app"),
 
-  title: {
-    default:
-      "Website Creator | Business, Restaurant & 3D Websites",
-    template: "%s | Sudarshan",
-  },
+  title: "Website Creator | Business, Restaurant & 3D Websites",
 
   description:
     "Creative website developer building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
@@ -41,14 +37,6 @@ export const metadata: Metadata = {
     description:
       "I build digital experiences that stand out. Business websites, restaurant websites, premium UI/UX and interactive 3D development by Sudarshan.",
     siteName: "Sudarshan Portfolio",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Sudarshan - Creative Website Developer Portfolio",
-      },
-    ],
   },
 
   twitter: {
@@ -56,7 +44,6 @@ export const metadata: Metadata = {
     title: "Website Creator | Business, Restaurant & 3D Websites",
     description:
       "Business websites, restaurant websites and interactive 3D experiences built to be fast, memorable and search-ready.",
-    images: ["/og-image.png"],
   },
 
   robots: {

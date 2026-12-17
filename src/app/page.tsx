@@ -3,6 +3,7 @@ import { StatementSection } from "@/components/portfolio/StatementSection";
 import { AboutSection } from "@/components/portfolio/AboutSection";
 import { ServicesSection } from "@/components/portfolio/ServicesSection";
 import { ServiceDirectory } from "@/components/portfolio/ServiceDirectory";
+import { InsightsSection } from "@/components/portfolio/InsightsSection";
 import { ContactSection } from "@/components/portfolio/ContactSection";
 import { SiteFooter } from "@/components/portfolio/SiteFooter";
 import {
@@ -39,6 +40,7 @@ export default function Home() {
       <AboutSection />
       <ServicesSection />
       <ServiceDirectory />
+      <InsightsSection />
       <ContactSection />
       <SiteFooter />
     </main>

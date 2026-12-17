@@ -9,6 +9,7 @@ import { ContactButton } from "./ContactButton";
 const NAV_LINKS = [
   { label: "About", href: "/#about" },
   { label: "Services", href: "/#services" },
+  { label: "Insights", href: "/blog" },
   { label: "Contact", href: "/#contact" },
 ];
 

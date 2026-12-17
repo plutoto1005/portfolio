@@ -268,3 +268,113 @@ export function ItemListSchema({
 }
 
 export type { FaqEntry, BreadcrumbItem };
+
+/**
+ * Blog schema for the insights index.
+ */
+export function BlogSchema({
+  name,
+  description,
+  path,
+  items,
+}: {
+  name: string;
+  description: string;
+  path: string;
+  items: { name: string; path: string; datePublished: string }[];
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "@id": `${PAGE_URL(path)}#blog`,
+    url: PAGE_URL(path),
+    name,
+    description,
+    inLanguage: "en-IN",
+    isPartOf: { "@id": WEBSITE_ID },
+    publisher: { "@id": PERSON_ID },
+    author: { "@id": PERSON_ID },
+    blogPost: items.map((item) => ({
+      "@type": "BlogPosting",
+      headline: item.name,
+      url: PAGE_URL(item.path),
+      datePublished: item.datePublished,
+      author: { "@id": PERSON_ID },
+    })),
+  };
+
+  return <JsonLd data={schema} />;
+}
+
+/**
+ * BlogPosting schema for a single article. Includes the real publication
+ * date and the author entity, but no review or rating data.
+ */
+export function BlogPostingSchema({
+  title,
+  description,
+  path,
+  datePublished,
+  keywords,
+}: {
+  title: string;
+  description: string;
+  path: string;
+  datePublished: string;
+  keywords: string[];
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${PAGE_URL(path)}#article`,
+    url: PAGE_URL(path),
+    headline: title,
+    name: title,
+    description,
+    datePublished,
+    dateModified: datePublished,
+    inLanguage: "en-IN",
+    keywords: keywords.join(", "),
+    isPartOf: { "@id": `${PAGE_URL("/blog")}#blog` },
+    mainEntityOfPage: { "@id": `${PAGE_URL(path)}#webpage` },
+    author: { "@id": PERSON_ID },
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/icon.jpg` },
+    },
+  };
+
+  return <JsonLd data={schema} />;
+}
+
+/**
+ * ContactPage schema for the dedicated contact route.
+ */
+export function ContactPageSchema({
+  path,
+  email,
+  name,
+}: {
+  path: string;
+  email: string;
+  name: string;
+}) {
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": `${PAGE_URL(path)}#contactpage`,
+    url: PAGE_URL(path),
+    name: `Contact ${name}`,
+    description:
+      "Contact page for enquiries about business websites, restaurant websites and 3D web development.",
+    inLanguage: "en-IN",
+    isPartOf: { "@id": WEBSITE_ID },
+    about: { "@id": PERSON_ID },
+    mainEntity: { "@id": PERSON_ID },
+    publisher: { "@id": PERSON_ID },
+  };
+
+  return <JsonLd data={schema} />;
+}

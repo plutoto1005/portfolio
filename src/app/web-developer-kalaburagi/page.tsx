@@ -22,9 +22,9 @@ import { ContactButton } from "@/components/portfolio/ContactButton";
 const PATH = "/web-developer-kalaburagi";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Website Creator in Kalaburagi | Web Developer & Designer",
+  title: "Website Creator in Kalaburagi | Sudarshan",
   description:
-    "Looking for a website creator or web developer in Kalaburagi? Sudarshan builds business, restaurant and 3D websites for local brands with fast, mobile-first, SEO-ready development and hands-on support.",
+    "Looking for a website creator in Kalaburagi? Sudarshan builds fast, mobile-first business, restaurant and 3D websites that rank in search.",
   path: PATH,
 });
 
@@ -386,7 +386,13 @@ export default function WebDeveloperKalaburagiPage() {
               description:
                 "Interactive WebGL scenes and scroll-driven animation that still load fast and stay indexable.",
             },
-          ]}
+                      {
+              href: "/blog",
+              title: "Insights & Guides",
+              description:
+                "Practical guides on hiring a website creator, page speed, local SEO and building 3D experiences that stay fast.",
+            },
+]}
         />
 
         <CtaBand

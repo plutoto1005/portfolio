@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ROUTES } from "@/lib/site";
+import { getPosts } from "@/lib/blog";
 
 /**
  * Site-wide footer with a crawlable link list to every genuine public page.
  */
 export function SiteFooter() {
   const year = new Date().getFullYear();
+  const posts = getPosts().slice(0, 4);
 
   return (
     <footer className="border-t border-[rgba(215,226,234,0.12)] bg-[#0C0C0C] px-5 py-12 sm:px-8 md:px-10">
@@ -40,6 +42,32 @@ export function SiteFooter() {
                             .replace(/^\//, "")
                             .replace(/-/g, " ")
                             .replace(/\b\w/g, (c) => c.toUpperCase())}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h2 className="text-xs font-medium uppercase tracking-[0.25em] text-[#D7E2EA]/40">
+              Insights
+            </h2>
+            <ul className="mt-4 flex flex-col gap-2.5">
+              <li>
+                <Link
+                  href="/blog"
+                  className="font-light text-[#D7E2EA]/70 transition-colors hover:text-[#D7E2EA]"
+                >
+                  All articles
+                </Link>
+              </li>
+              {posts.map((post) => (
+                <li key={post.slug}>
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className="font-light text-[#D7E2EA]/55 transition-colors hover:text-[#D7E2EA]"
+                  >
+                    {post.title}
                   </Link>
                 </li>
               ))}

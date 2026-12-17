@@ -22,7 +22,7 @@ import { ContactButton } from "@/components/portfolio/ContactButton";
 const PATH = "/restaurant-website-design";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Restaurant Website Design | Menus, Reservations & Ordering",
+  title: "Restaurant Website Design | Menus & Reservations",
   description:
     "Restaurant website design: photo-led menus, table reservations, online ordering, Google-friendly local SEO and a mobile experience built to fill tables.",
   path: PATH,
@@ -255,7 +255,13 @@ export default function RestaurantWebsiteDesignPage() {
               description:
                 "Hosting, support and search visibility for restaurants and local businesses.",
             },
-          ]}
+                      {
+              href: "/blog",
+              title: "Insights & Guides",
+              description:
+                "Practical guides on hiring a website creator, page speed, local SEO and building 3D experiences that stay fast.",
+            },
+]}
         />
 
         <CtaBand

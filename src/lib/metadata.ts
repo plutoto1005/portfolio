@@ -5,8 +5,6 @@ type BuildMetadataArgs = {
   title: string;
   description: string;
   path: string;
-  image?: string;
-  imageAlt?: string;
   type?: "website" | "article";
 };
 
@@ -18,12 +16,9 @@ export function buildPageMetadata({
   title,
   description,
   path,
-  image = "/og-image.png",
-  imageAlt = "Sudarshan - Creative Website Developer",
   type = "website",
 }: BuildMetadataArgs): Metadata {
   const url = PAGE_URL(path);
-  const imageUrl = image.startsWith("http") ? image : `${SITE_URL}${image}`;
 
   return {
     title,
@@ -36,13 +31,11 @@ export function buildPageMetadata({
       description,
       siteName: SITE_NAME,
       locale: "en_IN",
-      images: [{ url: imageUrl, width: 1200, height: 630, alt: imageAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [imageUrl],
     },
     robots: {
       index: true,

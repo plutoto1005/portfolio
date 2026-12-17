@@ -31,6 +31,14 @@ PATHS = [
     "/restaurant-website-design",
     "/3d-web-development",
     "/web-developer-kalaburagi",
+    "/contact",
+    "/blog",
+    "/blog/how-to-hire-a-website-creator",
+    "/blog/restaurant-website-design-guide",
+    "/blog/core-web-vitals-for-websites",
+    "/blog/3d-web-experiences-guide",
+    "/blog/website-creator-checklist",
+    "/blog/small-business-local-seo",
 ]
 
 

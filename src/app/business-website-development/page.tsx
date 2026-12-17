@@ -20,9 +20,9 @@ import { ContactButton } from "@/components/portfolio/ContactButton";
 const PATH = "/business-website-development";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Business Website Development Services",
+  title: "Business Website Development | Sudarshan",
   description:
-    "Custom business website development: clear information architecture, premium UI/UX, fast Core Web Vitals and search-friendly builds that turn visitors into enquiries.",
+    "Business website development with clear structure, premium UI/UX, fast Core Web Vitals and search-friendly builds that turn visitors into enquiries.",
   path: PATH,
 });
 
@@ -274,7 +274,13 @@ export default function BusinessWebsiteDevelopmentPage() {
               description:
                 "Working with local brands on hosting support, search visibility and hands-on collaboration.",
             },
-          ]}
+                      {
+              href: "/blog",
+              title: "Insights & Guides",
+              description:
+                "Practical guides on hiring a website creator, page speed, local SEO and building 3D experiences that stay fast.",
+            },
+]}
         />
 
         <CtaBand
