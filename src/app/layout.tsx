@@ -18,6 +18,9 @@ export const metadata: Metadata = {
   description:
     "SUDARSHAN is a creative website developer building modern business websites, premium UI/UX, interactive 3D experiences and high-performance web experiences.",
   alternates: { canonical: "/" },
+  verification: {
+    google: "GCehr-AOLObgOar4axivq49cfaFa0wZ6Nevdg7DuYoc",
+  },
   openGraph: {
     title: "SUDARSHAN -- Creative Website Developer",
     description:
