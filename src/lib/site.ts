@@ -1,4 +1,12 @@
-export const SITE_URL = "https://sudarshan-mywebsite-0d96.vercel.app";
+/**
+ * The canonical origin of the site. Antideploy sets SITE_URL to the live
+ * address on every deploy, so the deployed app always points its canonical
+ * URLs, sitemap and Open Graph tags at itself. The fallback is the public
+ * address used when the variable is absent, such as local development.
+ */
+export const SITE_URL = (
+  process.env.SITE_URL || "https://sudarshan.antideploy.app"
+).replace(/\/$/, "");
 
 export const SITE_NAME = "Sudarshan Portfolio";
 

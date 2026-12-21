@@ -5,6 +5,7 @@ import "./globals.css";
 import { Toaster } from "@/components/ui/sonner"
 import { TooltipProvider } from "@/components/ui/tooltip"
 import { Preloader } from "@/components/portfolio/Preloader"
+import { SITE_URL } from "@/lib/site"
 
 const kanit = Kanit({
   variable: "--font-kanit",
@@ -13,14 +14,14 @@ const kanit = Kanit({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sudarshan-mywebsite-0d96.vercel.app"),
+  metadataBase: new URL(SITE_URL),
 
   title: "Website Creator | Business, Restaurant & 3D Websites",
 
   description:
     "Creative website developer building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
 
-  alternates: { canonical: "https://sudarshan-mywebsite-0d96.vercel.app" },
+  alternates: { canonical: SITE_URL },
 
   verification: {
     google: "GCehr-AOLObgOar4axivq49cfaFa0wZ6Nevdg7DuYoc",
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://sudarshan-mywebsite-0d96.vercel.app/",
+    url: SITE_URL,
     title: "Website Creator | Business, Restaurant & 3D Websites",
     description:
       "I build digital experiences that stand out. Business websites, restaurant websites, premium UI/UX and interactive 3D development by Sudarshan.",
