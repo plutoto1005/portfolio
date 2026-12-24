@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
 import { getPosts } from "@/lib/blog";
+import { TYPE } from "@/lib/type";
 
 /**
  * Crawlable teaser for the insights section on the homepage. Sends visitors
@@ -24,8 +25,8 @@ export function InsightsSection() {
             Insights
           </p>
           <h2
-            className="hero-heading font-black uppercase leading-none tracking-tight"
-            style={{ fontSize: "clamp(1.8rem, 5vw, 3.5rem)" }}
+            className="hero-heading font-black normal-case leading-[1.1] tracking-tight"
+            style={{ fontSize: TYPE.title }}
           >
             Guides on building websites that get found
           </h2>
@@ -36,12 +37,15 @@ export function InsightsSection() {
             <li key={post.slug}>
               <FadeIn y={20} delay={index * 0.07}>
                 <article className="flex h-full flex-col gap-3 rounded-3xl border border-[rgba(215,226,234,0.15)] p-6 transition-colors duration-200 hover:border-[#D7E2EA]/40">
-                  <p className="text-[0.65rem] font-medium uppercase tracking-[0.25em] text-[#D7E2EA]/40">
+                  <p
+                    className="font-medium uppercase tracking-[0.25em] text-[#D7E2EA]/40"
+                    style={{ fontSize: TYPE.label }}
+                  >
                     {post.category} · {post.readingTime}
                   </p>
                   <h3
-                    className="font-medium uppercase leading-tight tracking-tight text-[#D7E2EA]"
-                    style={{ fontSize: "clamp(1rem, 1.9vw, 1.3rem)" }}
+                    className="font-medium normal-case leading-snug tracking-tight text-[#D7E2EA]"
+                    style={{ fontSize: TYPE.heading }}
                   >
                     <Link
                       href={`/blog/${post.slug}`}

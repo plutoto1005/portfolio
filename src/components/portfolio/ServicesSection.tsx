@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
+import { TYPE } from "@/lib/type";
 
 const SERVICES = [
   {
@@ -51,7 +52,7 @@ export function ServicesSection() {
       <FadeIn y={40} delay={0}>
         <h2
           className="mb-16 text-center font-black uppercase leading-none tracking-tight text-[#0C0C0C] sm:mb-20 md:mb-28"
-          style={{ fontSize: "clamp(3rem, 12vw, 160px)" }}
+          style={{ fontSize: TYPE.numeral }}
         >
           Services
         </h2>
@@ -67,26 +68,26 @@ export function ServicesSection() {
           >
             <span
               className="shrink-0 font-black leading-none text-[#0C0C0C]"
-              style={{ fontSize: "clamp(3rem, 10vw, 140px)" }}
+              style={{ fontSize: TYPE.numeral }}
             >
               {service.number}
             </span>
             <div className="flex flex-col justify-center gap-2">
               <h3
-                className="font-medium uppercase leading-tight text-[#0C0C0C]"
-                style={{ fontSize: "clamp(1rem, 2.2vw, 2.1rem)" }}
+                className="font-medium normal-case leading-tight text-[#0C0C0C]"
+                style={{ fontSize: TYPE.heading }}
               >
                 {service.name}
               </h3>
               <p
                 className="max-w-2xl font-light leading-relaxed text-[#0C0C0C] opacity-60"
-                style={{ fontSize: "clamp(0.85rem, 1.6vw, 1.25rem)" }}
+                style={{ fontSize: TYPE.body }}
               >
                 {service.description}
               </p>
               <Link
                 href={service.href}
-                className="group mt-2 inline-flex w-fit items-center gap-2 text-xs font-medium uppercase tracking-widest text-[#0C0C0C] opacity-70 underline decoration-[#0C0C0C]/25 underline-offset-8 transition-opacity hover:opacity-100"
+                className="group -ml-2 mt-2 inline-flex min-h-[44px] w-fit items-center gap-2 rounded-sm px-2 py-2 text-sm font-medium normal-case tracking-wide text-[#0C0C0C] opacity-70 underline decoration-[#0C0C0C]/25 underline-offset-4 transition-opacity hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0C0C0C]"
               >
                 Learn more
                 <ArrowUpRight

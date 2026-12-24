@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { FadeIn } from "./FadeIn";
+import { TYPE } from "@/lib/type";
 import { SERVICE_DIRECTORY } from "@/lib/site";
 
 /**
@@ -21,8 +22,8 @@ export function ServiceDirectory() {
             Explore the work
           </p>
           <h2
-            className="hero-heading font-black uppercase leading-none tracking-tight"
-            style={{ fontSize: "clamp(1.8rem, 5vw, 3.5rem)" }}
+            className="hero-heading font-black normal-case leading-[1.1] tracking-tight"
+            style={{ fontSize: TYPE.title }}
           >
             What this website creator delivers
           </h2>
@@ -38,8 +39,8 @@ export function ServiceDirectory() {
                 >
                   <span className="flex items-start justify-between gap-4">
                     <h3
-                      className="font-medium uppercase leading-tight text-[#D7E2EA]"
-                      style={{ fontSize: "clamp(1rem, 1.9vw, 1.35rem)" }}
+                      className="font-medium normal-case leading-snug text-[#D7E2EA]"
+                      style={{ fontSize: TYPE.heading }}
                     >
                       {item.label}
                     </h3>

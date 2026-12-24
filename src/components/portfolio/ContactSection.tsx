@@ -4,6 +4,7 @@ import { useState, type FormEvent } from "react";
 import { AlertCircle, CheckCircle2, Mail, Send } from "lucide-react";
 import { FadeIn } from "./FadeIn";
 import { ContactButton } from "./ContactButton";
+import { TYPE } from "@/lib/type";
 
 const EMAIL = "sudarshan.sr23@gmail.com";
 
@@ -107,8 +108,8 @@ export function ContactSection() {
       <div className="mx-auto max-w-5xl">
         <FadeIn y={40} delay={0}>
           <h2
-            className="hero-heading text-center font-black uppercase leading-none tracking-tight"
-            style={{ fontSize: "clamp(2.4rem, 8vw, 120px)" }}
+            className="hero-heading text-center font-black normal-case leading-[1.05] tracking-tight"
+            style={{ fontSize: TYPE.display }}
           >
             Have an idea?
             <br />{" "}
@@ -119,7 +120,7 @@ export function ContactSection() {
         <FadeIn y={20} delay={0.15}>
           <p
             className="mx-auto mt-8 max-w-[620px] text-center font-light leading-relaxed text-[#D7E2EA] opacity-80 sm:mt-10"
-            style={{ fontSize: "clamp(0.95rem, 1.6vw, 1.3rem)" }}
+            style={{ fontSize: TYPE.body }}
           >
             Have a business or project that needs a powerful online presence?
             Let&apos;s turn your vision into reality.
@@ -130,8 +131,8 @@ export function ContactSection() {
           <div className="mt-10 flex flex-col items-center gap-5 text-center sm:mt-12">
             <a
               href={`mailto:${EMAIL}`}
-              className="inline-flex items-center gap-3 font-medium tracking-wide text-[#D7E2EA] underline decoration-[#D7E2EA]/40 underline-offset-8 transition-colors duration-200 hover:opacity-70"
-              style={{ fontSize: "clamp(1rem, 2.2vw, 1.6rem)" }}
+              className="inline-flex min-h-[44px] items-center gap-3 rounded-sm font-medium tracking-wide text-[#D7E2EA] underline decoration-[#D7E2EA]/40 underline-offset-8 transition-colors duration-200 hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D7E2EA]"
+              style={{ fontSize: TYPE.heading }}
             >
               <Mail className="h-5 w-5" />
               {EMAIL}
@@ -153,7 +154,7 @@ export function ContactSection() {
           <form
             onSubmit={handleSubmit}
             noValidate
-            className="mt-16 grid gap-5 rounded-[40px] border border-[rgba(215,226,234,0.15)] p-6 sm:mt-20 sm:grid-cols-2 sm:p-10 md:rounded-[60px] md:p-12"
+            className="mx-auto mt-16 grid w-full max-w-[680px] gap-5 rounded-[40px] border border-[rgba(215,226,234,0.15)] p-6 sm:mt-20 sm:grid-cols-2 sm:p-10 md:rounded-[60px] md:p-12"
           >
             <div className="flex flex-col gap-2">
               <label

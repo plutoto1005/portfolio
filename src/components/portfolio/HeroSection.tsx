@@ -5,6 +5,7 @@ import Link from "next/link";
 import { FadeIn } from "./FadeIn";
 import { Magnet } from "./Magnet";
 import { ContactButton } from "./ContactButton";
+import { TYPE } from "@/lib/type";
 
 const NAV_LINKS = [
   { label: "About", href: "/#about" },
@@ -20,12 +21,12 @@ export function HeroSection() {
       className="relative flex h-screen flex-col overflow-x-clip bg-[#0C0C0C]"
     >
       <FadeIn y={-20} delay={0} duration={0.7} as="nav">
-        <div className="flex items-center justify-between px-6 pt-6 md:px-10 md:pt-8">
+        <div className="flex items-center justify-end gap-5 px-6 pt-6 md:gap-8 md:px-10 md:pt-8">
           {NAV_LINKS.map((link) => (
             <Link
               key={link.label}
               href={link.href}
-              className="text-sm font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity duration-200 hover:opacity-70 md:text-lg lg:text-[1.4rem]"
+              className="rounded-sm text-sm font-medium uppercase tracking-wider text-[#D7E2EA] transition-opacity duration-200 hover:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D7E2EA] md:text-base"
             >
               {link.label}
             </Link>
@@ -44,11 +45,14 @@ export function HeroSection() {
             </span>{" "}
             <span
               className="mt-3 block whitespace-nowrap font-bold normal-case tracking-tight text-[#D7E2EA]/70 sm:mt-4"
-              style={{ fontSize: "clamp(1rem, 3.2vw, 2.9rem)" }}
+              style={{ fontSize: TYPE.heading }}
             >
               Creative Website Developer
             </span>
           </h1>
+          <div className="mt-8 sm:mt-10">
+            <ContactButton href="#contact" />
+          </div>
         </FadeIn>
       </div>
 
@@ -76,17 +80,14 @@ export function HeroSection() {
         </FadeIn>
       </div>
 
-      <div className="mt-auto flex items-end justify-between gap-6 px-6 pb-7 sm:pb-8 md:px-10 md:pb-10">
-        <FadeIn y={20} delay={0.35}>
+      <div className="mt-auto flex items-end gap-6 px-6 pb-7 sm:pb-8 md:px-10 md:pb-10">
+        <FadeIn y={20} delay={0.5}>
           <p
             className="max-w-[220px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[300px] md:max-w-[360px]"
-            style={{ fontSize: "clamp(0.68rem, 1.05vw, 1.05rem)" }}
+            style={{ fontSize: TYPE.label }}
           >
             Website creator
           </p>
-        </FadeIn>
-        <FadeIn y={20} delay={0.5}>
-          <ContactButton href="#contact" />
         </FadeIn>
       </div>
     </section>

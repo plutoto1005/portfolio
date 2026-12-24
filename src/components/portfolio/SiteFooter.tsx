@@ -95,7 +95,7 @@ export function SiteFooter() {
         </nav>
       </div>
 
-      <p className="mx-auto mt-12 max-w-6xl border-t border-[rgba(215,226,234,0.08)] pt-6 text-center text-xs uppercase tracking-widest text-[#D7E2EA]/45">
+      <p className="mx-auto mt-12 max-w-6xl border-t border-[rgba(215,226,234,0.08)] pt-6 text-center text-xs normal-case tracking-wide text-[#D7E2EA]/45">
         © {year} Sudarshan. Creative Website Developer.
       </p>
     </footer>

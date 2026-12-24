@@ -4,6 +4,7 @@ import Image from "next/image";
 import { FadeIn } from "./FadeIn";
 import { AnimatedText } from "./AnimatedText";
 import { ContactButton } from "./ContactButton";
+import { TYPE } from "@/lib/type";
 
 const DECOR = {
   topLeft: {
@@ -124,8 +125,8 @@ export function AboutSection() {
       <div className="relative z-10 flex w-full max-w-4xl flex-col items-center gap-10 text-center sm:gap-14 md:gap-16">
         <FadeIn y={40} delay={0}>
           <h2
-            className="hero-heading font-black uppercase leading-none tracking-tight"
-            style={{ fontSize: "clamp(3rem, 12vw, 160px)" }}
+            className="hero-heading font-black normal-case leading-[1.1] tracking-tight"
+            style={{ fontSize: TYPE.numeral }}
           >
             A little about me.
           </h2>
@@ -134,7 +135,7 @@ export function AboutSection() {
         <AnimatedText
           text={ABOUT_TEXT}
           className="max-w-[560px] font-medium leading-relaxed text-[#D7E2EA]"
-          style={{ fontSize: "clamp(1rem, 2vw, 1.35rem)" }}
+          style={{ fontSize: TYPE.body }}
         />
 
         <div className="mt-4 sm:mt-6 md:mt-8">

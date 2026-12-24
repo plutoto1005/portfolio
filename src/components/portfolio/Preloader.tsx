@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
+import { TYPE } from "@/lib/type";
 
 const MIN_DURATION = 3000;
 
@@ -119,11 +120,11 @@ export function Preloader() {
 
             <div className="mt-3 flex items-end gap-1">
               <span className="hero-heading font-black leading-none tracking-tight"
-                style={{ fontSize: "clamp(3.5rem, 14vw, 9rem)" }}
+                style={{ fontSize: TYPE.numeral }}
               >
                 {String(rounded).padStart(3, "0")}
               </span>
-              <span className="pb-2 font-light text-[#D7E2EA] sm:pb-3" style={{ fontSize: "clamp(1rem, 3vw, 2rem)" }}>
+              <span className="pb-2 font-light text-[#D7E2EA] sm:pb-3" style={{ fontSize: TYPE.heading }}>
                 %
               </span>
             </div>
