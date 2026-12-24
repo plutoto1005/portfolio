@@ -16,7 +16,7 @@ import os
 import sys
 import urllib.request
 
-SITE_URL = "https://sudarshan.antideploy.app"
+SITE_URL = "https://sudarshanweb.vercel.app"
 KEY_FILE = "/tmp/indexnow_key"
 KEY_LOCATION = "/tmp/indexnow_key_location"
 

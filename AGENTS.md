@@ -41,7 +41,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 <!-- END:nextjs-agent-rules -->
 
 ## Deploying this project
-This project is hosted on Antideploy. The application id is in .antideploy.json.
-When the user asks to ship or update it, deploy to Antideploy: follow https://antideploy.com/agent.md,
-or use the Antideploy tools if they are installed. Do not set up another host unless the user asks.
-The account token lives in ~/.antideploy/config.json, outside this repo. Never write it into the project.
+The live site is https://sudarshanweb.vercel.app on Vercel (project "sudarshan", team slug "sudarshanweb").
+Deploy with `bun x vercel@latest --prod --yes`. The canonical host comes from the SITE_URL
+environment variable, which is set on the Vercel project, so never hardcode a host in the code.
+An Antideploy application also exists (id in .antideploy.json) and is currently paused because
+its Starter plan has not been started; deploy there only if the user asks. The Antideploy account
+token lives in ~/.antideploy/config.json, outside this repo. Never write it into the project.
