@@ -9,35 +9,35 @@ import { TYPE } from "@/lib/type";
 const DECOR = {
   topLeft: {
     src: "/images/decor-moon.webp",
-    alt: "",
+    alt: "Decorative 3D moon illustration",
     width: 400,
     height: 400,
     className:
-      "top-[4%] left-[1%] w-[84px] sm:left-[2%] sm:w-[112px] md:left-[4%] md:w-[148px]",
+      "top-[4%] left-[1%] w-[120px] sm:left-[2%] sm:w-[160px] md:left-[4%] md:w-[210px]",
   },
   bottomLeft: {
     src: "/images/decor-figure.webp",
-    alt: "",
+    alt: "Decorative 3D character illustration",
     width: 320,
     height: 340,
     className:
-      "bottom-[8%] left-[3%] w-[70px] sm:left-[6%] sm:w-[98px] md:left-[10%] md:w-[126px]",
+      "bottom-[8%] left-[3%] w-[100px] sm:left-[6%] sm:w-[140px] md:left-[10%] md:w-[180px]",
   },
   topRight: {
     src: "/images/decor-lego.webp",
-    alt: "",
+    alt: "Decorative 3D building blocks illustration",
     width: 400,
     height: 487,
     className:
-      "top-[4%] right-[1%] w-[84px] sm:right-[2%] sm:w-[112px] md:right-[4%] md:w-[148px]",
+      "top-[4%] right-[1%] w-[120px] sm:right-[2%] sm:w-[160px] md:right-[4%] md:w-[210px]",
   },
   bottomRight: {
     src: "/images/decor-group.webp",
-    alt: "",
+    alt: "Decorative 3D character group illustration",
     width: 420,
     height: 413,
     className:
-      "bottom-[8%] right-[3%] w-[91px] sm:right-[6%] sm:w-[119px] md:right-[10%] md:w-[154px]",
+      "bottom-[8%] right-[3%] w-[130px] sm:right-[6%] sm:w-[170px] md:right-[10%] md:w-[220px]",
   },
 };
 
@@ -55,7 +55,7 @@ export function AboutSection() {
         y={0}
         delay={0.1}
         duration={0.9}
-        className={`pointer-events-none absolute z-0 opacity-40 ${DECOR.topLeft.className}`}
+        className={`pointer-events-none absolute z-0 ${DECOR.topLeft.className}`}
       >
         <Image
           src={DECOR.topLeft.src}
@@ -63,7 +63,7 @@ export function AboutSection() {
           width={DECOR.topLeft.width}
           height={DECOR.topLeft.height}
           loading="lazy"
-          sizes="148px"
+          sizes="210px"
           className="h-auto w-full"
         />
       </FadeIn>
@@ -73,7 +73,7 @@ export function AboutSection() {
         y={0}
         delay={0.25}
         duration={0.9}
-        className={`pointer-events-none absolute z-0 opacity-40 ${DECOR.bottomLeft.className}`}
+        className={`pointer-events-none absolute z-0 ${DECOR.bottomLeft.className}`}
       >
         <Image
           src={DECOR.bottomLeft.src}
@@ -81,7 +81,7 @@ export function AboutSection() {
           width={DECOR.bottomLeft.width}
           height={DECOR.bottomLeft.height}
           loading="lazy"
-          sizes="126px"
+          sizes="180px"
           className="h-auto w-full"
         />
       </FadeIn>
@@ -91,7 +91,7 @@ export function AboutSection() {
         y={0}
         delay={0.15}
         duration={0.9}
-        className={`pointer-events-none absolute z-0 opacity-40 ${DECOR.topRight.className}`}
+        className={`pointer-events-none absolute z-0 ${DECOR.topRight.className}`}
       >
         <Image
           src={DECOR.topRight.src}
@@ -99,7 +99,7 @@ export function AboutSection() {
           width={DECOR.topRight.width}
           height={DECOR.topRight.height}
           loading="lazy"
-          sizes="148px"
+          sizes="210px"
           className="h-auto w-full"
         />
       </FadeIn>
@@ -109,7 +109,7 @@ export function AboutSection() {
         y={0}
         delay={0.3}
         duration={0.9}
-        className={`pointer-events-none absolute z-0 opacity-40 ${DECOR.bottomRight.className}`}
+        className={`pointer-events-none absolute z-0 ${DECOR.bottomRight.className}`}
       >
         <Image
           src={DECOR.bottomRight.src}
@@ -117,7 +117,7 @@ export function AboutSection() {
           width={DECOR.bottomRight.width}
           height={DECOR.bottomRight.height}
           loading="lazy"
-          sizes="154px"
+          sizes="220px"
           className="h-auto w-full"
         />
       </FadeIn>

@@ -3,7 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { AlertCircle, CheckCircle2, Mail, Send } from "lucide-react";
 import { FadeIn } from "./FadeIn";
-import { ContactButton, Button } from "./ContactButton";
+import { ContactButton } from "./ContactButton";
 import { TYPE } from "@/lib/type";
 
 const EMAIL = "sudarshan.sr23@gmail.com";
@@ -141,12 +141,10 @@ export function ContactSection() {
               <ContactButton
                 href={`mailto:${EMAIL}`}
                 label="Send Me an Email"
-                variant="primary"
               />
               <ContactButton
                 href={`mailto:${EMAIL}?subject=Let's%20collaborate`}
                 label="Let's Collaborate"
-                variant="secondary"
               />
             </div>
           </div>
@@ -255,10 +253,13 @@ export function ContactSection() {
             </div>
 
             <div className="flex flex-col gap-4 sm:col-span-2">
-              <Button type="submit" variant="secondary">
-                <Send className="h-4 w-4" aria-hidden />
+              <button
+                type="submit"
+                className="inline-flex w-fit items-center gap-2 rounded-full bg-[#D7E2EA] px-8 py-3 text-xs font-medium uppercase tracking-widest text-[#0C0C0C] transition-transform duration-200 hover:scale-[1.03] sm:text-sm"
+              >
+                <Send className="h-4 w-4" />
                 Send enquiry
-              </Button>
+              </button>
               <p className="text-xs font-light leading-relaxed text-[#D7E2EA] opacity-60">
                 This form has no backend attached yet. Submitting validates your
                 details and opens your email client with everything pre-filled,

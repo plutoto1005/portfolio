@@ -87,7 +87,7 @@ export function ServicesSection() {
               </p>
               <Link
                 href={service.href}
-                className="group mt-3 inline-flex min-h-[44px] w-fit items-center gap-2 rounded-full border border-[rgba(12,12,12,0.3)] px-5 py-2.5 text-sm font-medium normal-case tracking-wide text-[#0C0C0C] transition-[transform,background-color,color] duration-200 hover:scale-[1.03] hover:border-[#0C0C0C] hover:bg-[#0C0C0C] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0C0C0C]"
+                className="group -ml-2 mt-2 inline-flex min-h-[44px] w-fit items-center gap-2 rounded-sm px-2 py-2 text-sm font-medium normal-case tracking-wide text-[#0C0C0C] opacity-70 underline decoration-[#0C0C0C]/25 underline-offset-4 transition-opacity hover:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0C0C0C]"
               >
                 Learn more
                 <ArrowUpRight
