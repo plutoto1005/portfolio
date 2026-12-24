@@ -34,7 +34,7 @@ export function HeroSection() {
         </div>
       </FadeIn>
 
-<div className="relative overflow-hidden">
+      <div className="relative z-20 overflow-hidden">
         <FadeIn y={40} delay={0.15}>
           <h1 className="w-full font-black uppercase leading-none tracking-tight">
             <span className="hero-heading block whitespace-nowrap text-[13vw] sm:text-[14vw] md:text-[15vw] lg:text-[15.5vw]">
@@ -50,8 +50,20 @@ export function HeroSection() {
               Creative Website Developer
             </span>
           </h1>
-          <div className="mt-8 sm:mt-10">
-            <ContactButton href="#contact" />
+          <div className="mt-8 flex flex-wrap items-center gap-6 sm:mt-10">
+            <ContactButton href="#contact" label="Contact Me" size="lg" />
+            <div className="flex items-center gap-3">
+              <span
+                aria-hidden
+                className="h-px w-8 bg-[#D7E2EA]/40 sm:w-10"
+              />
+              <p
+                className="font-light uppercase leading-snug tracking-wide text-[#D7E2EA]"
+                style={{ fontSize: TYPE.label }}
+              >
+                Website creator
+              </p>
+            </div>
           </div>
         </FadeIn>
       </div>
@@ -77,17 +89,6 @@ export function HeroSection() {
               draggable={false}
             />
           </Magnet>
-        </FadeIn>
-      </div>
-
-      <div className="mt-auto flex items-end gap-6 px-6 pb-7 sm:pb-8 md:px-10 md:pb-10">
-        <FadeIn y={20} delay={0.5}>
-          <p
-            className="max-w-[220px] font-light uppercase leading-snug tracking-wide text-[#D7E2EA] sm:max-w-[300px] md:max-w-[360px]"
-            style={{ fontSize: TYPE.label }}
-          >
-            Website creator
-          </p>
         </FadeIn>
       </div>
     </section>
