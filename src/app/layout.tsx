@@ -16,10 +16,10 @@ const kanit = Kanit({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
 
-  title: "Website Creator | Business, Restaurant & 3D Websites",
+  title: "Sudarshan | Creative Website Developer",
 
   description:
-    "Creative website developer building business websites, restaurant websites and interactive 3D experiences that load fast and rank well in Google.",
+    "I build digital experiences that stand out. Explore my portfolio of modern websites, creative development, business, restaurant and 3D web experiences.",
 
   alternates: { canonical: SITE_URL },
 
@@ -34,15 +34,15 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: SITE_URL,
-    title: "Website Creator | Business, Restaurant & 3D Websites",
+    title: "Sudarshan | Creative Website Developer",
     description:
-      "I build digital experiences that stand out. Business websites, restaurant websites, premium UI/UX and interactive 3D development by Sudarshan.",
+      "I build digital experiences that stand out. Explore my portfolio of modern websites, creative development, business, restaurant and 3D web experiences.",
     siteName: "Sudarshan Portfolio",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Website Creator | Business, Restaurant & 3D Websites",
+    title: "Sudarshan | Creative Website Developer",
     description:
       "Business websites, restaurant websites and interactive 3D experiences built to be fast, memorable and search-ready.",
   },
